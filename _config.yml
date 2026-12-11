@@ -1,0 +1,6 @@
+title: Picture Blocks
+description: Privacy Policy and Terms of Use for the Picture Blocks puzzle game
+theme: jekyll-theme-minimal
+markdown: kramdown
+exclude:
+  - README.md
