@@ -158,6 +158,8 @@ What may be kept: records of purchases that I must keep for tax and accounting r
 
 Uninstalling the App deletes everything stored on your device.
 
+Step-by-step instructions are also on the [Delete your account](../delete-account/) page.
+
 ---
 
 ## 7. Your rights
