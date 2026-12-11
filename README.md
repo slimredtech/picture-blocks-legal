@@ -7,7 +7,7 @@ This folder holds the Privacy Policy and Terms of Use for Picture Blocks. They a
 | `privacy-policy.md` | `https://<github-user>.github.io/<repo>/privacy/` |
 | `terms-of-use.md` | `https://<github-user>.github.io/<repo>/terms/` |
 | `index.md` | `https://<github-user>.github.io/<repo>/` |
-| Account deletion | `https://<github-user>.github.io/<repo>/privacy/#delete-account` |
+| `delete-account.md` | `https://<github-user>.github.io/<repo>/delete-account/` |
 
 ---
 
@@ -51,7 +51,7 @@ git remote add origin https://github.com/<github-user>/picture-blocks-legal.git
 git push -u origin main
 ```
 
-(Or, on github.com, use **Add file → Upload files** and drag in the four files: `_config.yml`, `index.md`, `privacy-policy.md` and `terms-of-use.md`.)
+(Or, on github.com, use **Add file → Upload files** and drag in the five files: `_config.yml`, `index.md`, `privacy-policy.md`, `terms-of-use.md` and `delete-account.md`.)
 
 ### 2.3 Turn on Pages
 1. In the repository, go to **Settings → Pages**.
@@ -71,7 +71,7 @@ Edit the `.md` file, change the **Effective date**, then commit and push. The si
 |---|---|
 | App | EAS env vars `EXPO_PUBLIC_PRIVACY_URL` and `EXPO_PUBLIC_TERMS_URL` (production). They currently fall back to `example.com` in `src/config/env.ts`. Then rebuild or run `eas update`. |
 | Play Console → **App content → Privacy policy** | The `/privacy/` URL |
-| Play Console → **App content → Data safety → Account deletion URL** | The `/privacy/#delete-account` URL |
+| Play Console → **App content → Data safety → Account deletion URL** | The `/delete-account/` URL |
 | Play Console → **Store listing** | Your contact email (the same as in the policy) |
 | AdMob → **Privacy & messaging** (GDPR and US messages) | The `/privacy/` URL |
 | Google Cloud → **OAuth consent screen** | Privacy and terms URLs, plus the GitHub Pages domain as an authorised domain |
@@ -83,7 +83,7 @@ These answers match the policy. If you add an SDK or new data, update both.
 
 - **Does your app collect or share user data?** Yes.
 - **Is all data encrypted in transit?** Yes.
-- **Can users request deletion?** Yes: in-app, plus the URL above.
+- **Can users request deletion?** Yes: in-app, plus the `/delete-account/` URL.
 
 | Data type | Collected | Shared* | Optional? | Purposes |
 |---|---|---|---|---|
