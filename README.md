@@ -1,6 +1,6 @@
-# Picture Blocks: legal pages
+# ArtBoard Puzzle: legal pages
 
-This folder holds the Privacy Policy and Terms of Use for Picture Blocks. They are set up to publish with **GitHub Pages**.
+This folder holds the Privacy Policy and Terms of Use for ArtBoard Puzzle. They are set up to publish with **GitHub Pages**.
 
 | File | Published at |
 |---|---|
