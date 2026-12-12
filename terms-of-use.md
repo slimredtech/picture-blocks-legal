@@ -1,17 +1,17 @@
 ---
 layout: default
-title: Terms of Use – Picture Blocks
+title: Terms of Use – ArtBoard Puzzle
 permalink: /terms/
 ---
 
 # Terms of Use
 
-**App:** Picture Blocks (Android package `com.beyapps.pictureblockspuzzle`)
-**Developer:** [YOUR FULL NAME], an individual developer ("I", "me", "my")
-**Contact:** [CONTACT EMAIL]
-**Effective date:** [PUBLICATION DATE]
+**App:** ArtBoard Puzzle (Android package `com.beyapps.pictureblockspuzzle`)
+**Developer:** Slimane Nacer Bey, an individual developer ("I", "me", "my")
+**Contact:** nacer.bey7@gmail.com
+**Effective date:** 12/12/2026
 
-These Terms of Use ("Terms") are an agreement between you and me about your use of the Picture Blocks mobile game (the "App"). By downloading, installing or using the App, you agree to these Terms and to the [Privacy Policy](../privacy/). If you do not agree, please do not use the App.
+These Terms of Use ("Terms") are an agreement between you and me about your use of the ArtBoard Puzzle mobile game (the "App"). By downloading, installing or using the App, you agree to these Terms and to the [Privacy Policy](../privacy/). If you do not agree, please do not use the App.
 
 These Terms apply in addition to the [Google Play Terms of Service](https://play.google.com/about/play-terms/). If they conflict about a purchase made through Google Play, Google Play's terms apply.
 
@@ -39,7 +39,7 @@ You may not:
 
 ## 3. Ownership
 
-The App and all its content, including the artwork, level designs, sounds, music, text, logos and code, are owned by me or my licensors and are protected by copyright and other intellectual property laws. "Picture Blocks" and its logo are my trademarks. These Terms do not give you any ownership rights, only the licence in section 2.
+The App and all its content, including the artwork, level designs, sounds, music, text, logos and code, are owned by me or my licensors and are protected by copyright and other intellectual property laws. "ArtBoard Puzzle" and its logo are my trademarks. These Terms do not give you any ownership rights, only the licence in section 2.
 
 Third-party software included in the App is licensed under its own open-source licences.
 
@@ -76,7 +76,7 @@ The App offers an optional **Premium** upgrade that removes ads and adds benefit
 
 **Free trials or introductory offers**, if any, convert to a paid subscription at the end of the trial unless you cancel before it ends.
 
-**Cancelling a subscription:** open the Google Play Store → your profile picture → **Payments & subscriptions → Subscriptions** → Picture Blocks → **Cancel**. Premium stays active until the end of the period you already paid for. **Uninstalling the App or deleting your account does not cancel a subscription.**
+**Cancelling a subscription:** open the Google Play Store → your profile picture → **Payments & subscriptions → Subscriptions** → ArtBoard Puzzle → **Cancel**. Premium stays active until the end of the period you already paid for. **Uninstalling the App or deleting your account does not cancel a subscription.**
 
 **Refunds** are handled by Google under the [Google Play refund policy](https://support.google.com/googleplay/answer/2479637). I cannot issue refunds directly, except where the law requires it.
 
@@ -138,7 +138,7 @@ To the extent the law allows, you agree to indemnify me against claims, losses a
 
 These Terms are governed by the laws of **[YOUR COUNTRY]**, without regard to its conflict-of-law rules. Disputes will be handled by the courts of **[YOUR COUNTRY / CITY]**. If you are a consumer living in another country, you keep the protection of the mandatory laws of your country and may bring a claim in your local courts.
 
-Before starting any formal dispute, please contact me at [CONTACT EMAIL] so we can try to solve the issue informally.
+Before starting any formal dispute, please contact me at nacer.bey7@gmail.com so we can try to solve the issue informally.
 
 ---
 
@@ -155,5 +155,5 @@ Before starting any formal dispute, please contact me at [CONTACT EMAIL] so we c
 
 ## 15. Contact
 
-[YOUR FULL NAME]
-Email: **[CONTACT EMAIL]**
+Slimane Nacer Bey
+Email: **nacer.bey7@gmail.com**
