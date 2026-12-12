@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Picture Blocks – Legal
+title: ArtBoard Puzzle – Legal
 ---
 
-# Picture Blocks
+# ArtBoard Puzzle
 
 A calm sliding-block picture puzzle for Android.
 
