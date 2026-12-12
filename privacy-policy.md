@@ -1,17 +1,17 @@
 ---
 layout: default
-title: Privacy Policy – Picture Blocks
+title: Privacy Policy – ArtBoard Puzzle
 permalink: /privacy/
 ---
 
 # Privacy Policy
 
-**App:** Picture Blocks (Android package `com.beyapps.pictureblockspuzzle`)
-**Developer:** [YOUR FULL NAME], an individual developer ("I", "me", "my")
-**Contact:** [CONTACT EMAIL]
-**Effective date:** [PUBLICATION DATE, e.g. 1 January 2027]
+**App:** ArtBoard Puzzle (Android package `com.beyapps.pictureblockspuzzle`)
+**Developer:** Slimane Nacer Bey, an individual developer ("I", "me", "my")
+**Contact:** nacer.bey7@gmail.com
+**Effective date:** 12/12/2026
 
-This Privacy Policy explains what information Picture Blocks (the "App") collects, why it is collected, who it is shared with, and the choices you have. It applies to the App on Google Play and any other store where I publish it.
+This Privacy Policy explains what information ArtBoard Puzzle (the "App") collects, why it is collected, who it is shared with, and the choices you have. It applies to the App on Google Play and any other store where I publish it.
 
 The short version:
 
@@ -150,7 +150,7 @@ AdMob data is kept according to Google's own retention policies.
 
 **Inside the App:** if you signed in with Google, open **Settings → Delete account** and confirm. This permanently deletes your cloud account, your backed-up progress and your stored entitlements, and wipes the progress stored on your phone. This cannot be undone.
 
-**Without the App, or for an anonymous backup:** email **[CONTACT EMAIL]** with the subject "Delete my Picture Blocks data". Include the Google email address you signed in with, or, for an anonymous account, the user ID from the App if you can find it. I will delete the account and its data within **30 days** and confirm by email.
+**Without the App, or for an anonymous backup:** email **nacer.bey7@gmail.com** with the subject "Delete my ArtBoard Puzzle data". Include the Google email address you signed in with, or, for an anonymous account, the user ID from the App if you can find it. I will delete the account and its data within **30 days** and confirm by email.
 
 What is deleted: your account, email, name, profile picture, progress and Premium status stored on my servers.
 
@@ -174,7 +174,7 @@ Depending on where you live (for example under the EU/UK GDPR, Brazil's LGPD, or
 - data portability;
 - not be discriminated against for exercising these rights.
 
-To exercise any of these rights, email **[CONTACT EMAIL]**. I may need to confirm that the account belongs to you before acting. I will reply within the time the law requires (usually 30 days). If you are in the EEA or UK, you can also complain to your local data protection authority.
+To exercise any of these rights, email **nacer.bey7@gmail.com**. I may need to confirm that the account belongs to you before acting. I will reply within the time the law requires (usually 30 days). If you are in the EEA or UK, you can also complain to your local data protection authority.
 
 ---
 
@@ -204,6 +204,6 @@ I may update this policy when the App or the law changes. The "Effective date" a
 
 ## 12. Contact
 
-[YOUR FULL NAME]
-Email: **[CONTACT EMAIL]**
+Slimane Nacer Bey
+Email: **nacer.bey7@gmail.com**
 [OPTIONAL: Country or postal address, as shown on your Google Play developer profile]
