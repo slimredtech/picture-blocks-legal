@@ -9,7 +9,7 @@ permalink: /delete-account/
 **App:** ArtBoard Puzzle (Android package `com.beyapps.pictureblockspuzzle`)
 **Developer:** Slimane Nacer Bey
 **Contact:** nacer.bey7@gmail.com
-**Effective date:** 16/12/2026
+**Effective date:** 11/12/2026
 
 This page explains how to delete your ArtBoard Puzzle account and the data linked to it. You can do it inside the App, or by email if you no longer have the App installed.
 
@@ -58,7 +58,7 @@ I may ask you to confirm that the account belongs to you. I will delete the acco
 | Data                                       | Why it is kept                                                           | How long                                      |
 | ------------------------------------------ | ------------------------------------------------------------------------ | --------------------------------------------- |
 | Purchase records (Google Play, RevenueCat) | Tax, accounting and fraud prevention                                     | As long as the law requires                   |
-| Firebase Analytics events                  | Already collected; linked only to a random ID, not to your name or email | Up to [2 / 14] months, then deleted by Google |
+| Firebase Analytics events                  | Already collected; linked only to a random ID, not to your name or email | Up to 14 months, then deleted by Google |
 | Crashlytics crash reports                  | Already collected; linked only to a random ID                            | About 90 days                                 |
 | Your deletion request email                | Proof that the request was handled                                       | Up to 2 years                                 |
 
