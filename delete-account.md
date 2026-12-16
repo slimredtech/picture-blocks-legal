@@ -9,7 +9,7 @@ permalink: /delete-account/
 **App:** ArtBoard Puzzle (Android package `com.beyapps.pictureblockspuzzle`)
 **Developer:** Slimane Nacer Bey
 **Contact:** nacer.bey7@gmail.com
-**Effective date:** 11/12/2026
+**Effective date:** 16/12/2026
 
 This page explains how to delete your ArtBoard Puzzle account and the data linked to it. You can do it inside the App, or by email if you no longer have the App installed.
 
@@ -32,7 +32,7 @@ Your account is deleted straight away. The App then signs you out and wipes the 
 
 Use this if you no longer have the App, or if you play with an anonymous backup (without Google sign-in).
 
-1. Send an email to **[CONTACT EMAIL]**.
+1. Send an email to **nacer.bey7@gmail.com**.
 2. Use the subject **"Delete my ArtBoard Puzzle data"**.
 3. Include:
    - the Google email address you signed in with, **or**
@@ -66,4 +66,4 @@ Uninstalling the App deletes everything stored on your phone, but it does **not*
 
 ---
 
-For more detail on what the App collects, see the [Privacy Policy](../privacy/). Questions: **[CONTACT EMAIL]**.
+For more detail on what the App collects, see the [Privacy Policy](../privacy/). Questions: **nacer.bey7@gmail.com**.
