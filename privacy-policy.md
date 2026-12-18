@@ -9,7 +9,7 @@ permalink: /privacy/
 **App:** ArtBoard Puzzle (Android package `com.beyapps.pictureblockspuzzle`)
 **Developer:** Slimane Nacer Bey, an individual developer ("I", "me", "my")
 **Contact:** nacer.bey7@gmail.com
-**Effective date:** 12/12/2026
+**Effective date:** 18/12/2026
 
 This Privacy Policy explains what information ArtBoard Puzzle (the "App") collects, why it is collected, who it is shared with, and the choices you have. It applies to the App on Google Play and any other store where I publish it.
 
@@ -40,9 +40,12 @@ Once you reach about level 3, the App creates an **anonymous account** so your p
 - A random user ID
 - Your App language
 - Your progress per level (stars, best time, number of attempts, completion date)
-- Totals derived from that progress (total stars, levels completed, highest level)
+- Totals derived from that progress (total stars, levels completed, highest level), your stars earned this week, and the dates those star counts last changed
+- A **randomly generated nickname** (for example "Cozy Fox 482")
 - Whether you have Premium and when it expires
 - Account creation, last update and last sign-in dates
+
+**Leaderboard.** Your random nickname, stars (this week and all time) and rank are visible to other players on the in-app leaderboard. Your email, Google name, picture and user ID are never shown there. Deleting your account removes you from the leaderboard.
 
 **If you sign in with Google**, Google shares your **email address, name and profile picture** with the App (the `email` and `profile` permissions). They are stored with your account so you can restore your progress on another device. I never receive your Google password.
 
@@ -98,6 +101,7 @@ The App does not access your precise or approximate **location** (GPS), contacts
 | Purpose                                          | Data                             | Legal basis (EU/UK GDPR)                                                                   |
 | ------------------------------------------------ | -------------------------------- | ------------------------------------------------------------------------------------------ |
 | Run the game and save progress                   | Device-stored data, cloud backup | Performance of a contract (providing the App you asked for)                                |
+| Show the leaderboard                             | Random nickname, stars, rank     | Legitimate interests (a fun, competitive game)                                           |
 | Restore progress across devices (Google sign-in) | Email, name, picture, progress   | Performance of a contract                                                                  |
 | Deliver and verify Premium purchases             | Purchase data, user ID           | Performance of a contract; legal obligations (tax, accounting)                             |
 | Fix crashes and keep the App secure              | Crash reports, technical data    | Legitimate interests (a working, secure App)                                               |
